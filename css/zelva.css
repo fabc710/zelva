@@ -503,6 +503,7 @@ p:last-child { margin-bottom: 0; }
 /* ---------- Tarjetas de artículos ------------------------------------- */
 .posts { display: grid; grid-template-columns: 1.25fr 1fr; gap: 28px; }
 .posts__side { display: grid; gap: 28px; }
+.posts--duo { grid-template-columns: 1fr 1fr; }
 .post-card {
   display: flex; flex-direction: column; background: var(--white);
   border: 1px solid var(--green-12); border-radius: var(--radius-lg); overflow: hidden;
@@ -966,7 +967,7 @@ p:last-child { margin-bottom: 0; }
 .js .wizard-head .wizard-steps { display: grid; }
 .js .wizard-head .wizard-bar { display: block; }
 
-.choice-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.choice-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
 .choice { position: relative; display: block; }
 .choice--wide { grid-column: 1 / -1; }
 .choice input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
@@ -1271,3 +1272,9 @@ fieldset.field { border: 0; margin: 0; padding: 0; }
 @media print {
   .site-header, .mobile-cta, .drawer, .site-footer, .cta, .article-aside { display: none !important; }
 }
+
+/* ---------- Teléfono oculto temporalmente ---------------------------
+   Para volver a mostrarlo: pon el número real en las páginas (hoy dice
+   (000) 000-0000) y borra este bloque completo. */
+[data-oculto="telefono"] { display: none !important; }
+.mobile-cta { grid-template-columns: 1fr; }
